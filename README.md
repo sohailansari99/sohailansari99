@@ -1,137 +1,98 @@
-# 👋 Hi, I'm Sohail Ansari
+<div align="center">
 
-### Full-Stack Developer | Software Engineer | Problem Solver
+# Sohail Ansari
 
-I build scalable web applications, backend systems, and user-focused digital experiences.
+**Full-Stack Developer · Software Engineer**
 
-- 💻 Focused on **Full-Stack Development & Software Engineering**
-- 🚀 Building real-world applications using the MERN stack
-- 🛠️ Exploring **DevOps, Docker, CI/CD & Cloud Technologies**
-- 🧠 Strengthening Data Structures, Algorithms & Problem Solving
-- 🎯 Open to Software Development Internships and Opportunities
+Computer Science & Engineering undergraduate building scalable web applications, secure backend systems, and AI-assisted tools.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sohail-ansari-618389320)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sohailjustin40@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sohailansari99)
+![Status](https://img.shields.io/badge/Open%20to-Internships-2ea44f?style=flat-square)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## Summary
 
-I'm a Computer Science and Engineering undergraduate passionate about designing and developing practical software solutions.
+I design and build end-to-end software, from responsive React interfaces to REST APIs, relational and document databases, and cloud deployment. My work centers on clean architecture, secure authentication, and practical, production-style applications. I am currently seeking **Software Development internship** opportunities.
 
-I enjoy working across the development lifecycle — from building responsive frontend interfaces to developing REST APIs, managing databases, and deploying applications.
+## Core Competencies
 
-**Currently focused on:**
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript, TypeScript, HTML, CSS |
+| **Frontend** | React, Tailwind CSS |
+| **Backend** | Node.js, Express.js, Fastify, REST APIs, Socket.io |
+| **Databases** | MongoDB, PostgreSQL, Prisma ORM |
+| **Auth & Security** | JWT, HTTP-only cookies, role-based access control |
+| **Tools & DevOps** | Git, GitHub, Docker, CI/CD (GitHub Actions), Postman, Render |
+| **Fundamentals** | Data Structures & Algorithms, System Design, Database Design |
 
-- Full-Stack Web Development
-- Backend Engineering & API Development
-- Database Design and Optimization
-- DevOps and Deployment Automation
+## Featured Projects
+
+### SmartHiring: Campus Recruitment & Assessment Platform
+Full-stack platform that streamlines campus recruitment, eligibility verification, and technical assessments.
+
+- Role-based access for students, companies, and college officers
+- Configurable eligibility rules per recruitment drive
+- Coding, aptitude, and interview assessments
+- Secure authentication with JWT and HTTP-only cookies
+
+**Stack:** `Node.js` `TypeScript` `Fastify` `React` `PostgreSQL` `Prisma`
+
+---
+
+### RemindX: AI-Powered Task Management System
+Task management application that uses AI to create reminders, generate study plans, and prioritize tasks dynamically.
+
+- AI-powered task assistance via OpenRouter
+- Scheduled reminders and automated notifications
+- Real-time updates with Socket.io and user authentication
+
+**Stack:** `React` `Node.js` `Express.js` `MongoDB` `Socket.io` `OpenRouter`
+**Links:** [Repository](https://github.com/sohailansari99/-AI-Task-Reminder-System1) · [Live Demo](https://ai-task-reminder-system1.onrender.com)
+
+---
+
+### OS Vulnerability Detection Framework
+Security-focused system designed to detect and respond to common operating system vulnerabilities such as buffer overflows and privilege escalation.
+
+**Stack:** `HTML`
+**Links:** [Repository](https://github.com/sohailansari99/os-vulnerability-detection-framework)
+
+---
+
+### Stationery E-Commerce Platform
+Full-stack e-commerce application for managing stationery products and online shopping workflows.
+
+- Authentication and authorization
+- Product catalog, shopping cart, and order management
+- Product reviews and ratings via a RESTful API
+
+**Stack:** `Node.js` `Express.js` `MongoDB` `JavaScript`
+**Links:** [Repository](https://github.com/sohailansari99/stationary_Shop) · [Live Demo](https://stationary-ecommerce-platform-app.onrender.com)
+
+---
+
+## Current Focus
+
+- Full-stack development with the MERN stack and TypeScript
+- Backend engineering, API design, and database optimization
+- Docker, CI/CD, and cloud deployment
 - Data Structures & Algorithms
+- Application security
 
----
+## GitHub Activity
 
-## 🛠️ Technical Skills
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sohailansari99&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohailansari99&layout=compact&theme=default&hide_border=true" height="165" alt="Top languages"/>
+</p>
 
-### Languages
+## Contact
 
-
-
-
-\
-
-
-### Frontend Development
-
-
-
-
-\
-
-
-### Backend Development
-
-
-
-\
-
-
-### Databases
-
-\
-
-
-### Tools & DevOps
-
-
-
-
-
-\
-
-
----
-
-## 🚀 Featured Projects
-
-### 1. SmartHiring — Campus Recruitment & Assessment Platform
-
-A full-stack platform designed to streamline campus recruitment, candidate eligibility verification, and technical assessments.
-
-**Key Features:**
-
-- Role-based access for students, companies, and college officers.
-- Configurable eligibility rules for recruitment drives.
-- Coding, aptitude, and interview assessments.
-- Secure authentication using JWT and HTTP-only cookies.
-- Centralized recruitment and assessment management.
-
-**Tech Stack:** Node.js, TypeScript, Fastify, React, PostgreSQL, Prisma.
-
-### 2. RemindX — AI-Powered Task Management System
-
-A task management and reminder application that combines intelligent task assistance with automated notifications.
-
-**Key Features:**
-
-- Task creation and management.
-- AI-powered task assistance.
-- Automated reminders and scheduled notifications.
-- Real-time updates and user authentication.
-
-**Tech Stack:** React, Node.js, Express.js, MongoDB, OpenRouter, Socket.io.
-
-🔗 [View Repository](https://github.com/sohailansari99/-AI-Task-Reminder-System1) | [Live Demo](https://ai-task-reminder-system1.onrender.com)
-
-### 3. Stationery E-Commerce Platform
-
-A full-stack e-commerce application built to manage stationery products and online shopping workflows.
-
-**Key Features:**
-
-- User authentication and authorization.
-- Product management and browsing.
-- Shopping cart and order management.
-- Product reviews and ratings.
-- RESTful API integration.
-
-**Tech Stack:** Node.js, Express.js, MongoDB, JavaScript.
-
-🔗 [View Repository](https://github.com/sohailansari99/stationary_Shop) | [Live Demo](https://stationary-ecommerce-platform-app.onrender.com)
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sohailansari99&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sohailansari99\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sohailansari99&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sohailansari99\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sohailansari99&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sohailansari99\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="left">   \<a href="[https://github.com/sohailansari99](https://github.com/sohailansari99)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/sohail-ansari-618389320](https://linkedin.com/in/sohail-ansari-618389320)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:sohailjustin40\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">   \<i>"Building solutions, learning continuously, and turning ideas into reality."\</i> \</p>
-
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+- **Email:** [sohailjustin40@gmail.com](mailto:sohailjustin40@gmail.com)
+- **LinkedIn:** [linkedin.com/in/sohail-ansari-618389320](https://linkedin.com/in/sohail-ansari-618389320)
